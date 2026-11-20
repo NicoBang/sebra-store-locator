@@ -3822,8 +3822,8 @@
     "State/Province": ""
   },
   {
-    "Company": "BABYHUIS LITHOIJENVAAR V.O.F. / De Kindercompagnie",
-    "Address": "De Kinder CompagniePrelaat Van de Bergplein 5",
+    "Company": "Kindercompagnie",
+    "Address": "Prelaat Van de Bergplein 5",
     "Postal code": "5396",
     "City": "PH Lithoijen",
     "Country": "NL",
@@ -3833,20 +3833,6 @@
     "Physical": "X",
     "Latitude": "51.8009283",
     "Longitude": "5.4591853",
-    "State/Province": ""
-  },
-  {
-    "Company": "IKenIK",
-    "Address": "Jan van Schaffelaarstraat 50",
-    "Postal code": "",
-    "City": "Barneveld",
-    "Country": "NL",
-    "Website": "https://www.ikenik.nl/",
-    "Phone": "088 - 86 59 399",
-    "Online": "X",
-    "Physical": "X",
-    "Latitude": "52.1408453",
-    "Longitude": "5.5872061",
     "State/Province": ""
   },
   {
