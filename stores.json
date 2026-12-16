@@ -5710,5 +5710,19 @@
     "Latitude": "40.5830803",
     "Longitude": "22.9600784",
     "State/Province": ""
+  },
+  {
+    "Company": "Tots",
+    "Address": "3 Al-Farabi Ave, Office 2",
+    "Postal code": "10000",
+    "City": "Astana",
+    "Country": "KZ",
+    "Website": "https://tots.kz/sebra",
+    "Phone": "007 87015555901",
+    "Online": "x",
+    "Physical": "x",
+    "Latitude": "53.2206954",
+    "Longitude": "63.6191674",
+    "State/Province": ""
   }
 ]
